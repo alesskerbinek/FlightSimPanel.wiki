@@ -6,7 +6,7 @@ And there is a GitHub Wiki as well !!!!
 
 This is a test image to check whether adding images work
 
-![Bottom](https://github.com/alesskerbinek/FlightSimPanel/blob/main/NavCom/PCB/v1.0_Bottom.PNG)
+<img src="/alesskerbinek/FlightSimPanel/blob/main/NavCom/PCB/v1.0_Bottom.PNG" width="500"/>
 
 The directory structure is as follows:
 <pre>
