@@ -2,7 +2,7 @@
 Flight simulator peripheral units
 
 This is a test link to [NavCom](NavCom/) page. There you can read the datails about the directory contents.
-And there is a GitHub Wiki as well !!!!
+And there is a GitHub Wiki as well (which can be cloned as repository) !!!!
 
 This is a test image to check whether adding images work
 
