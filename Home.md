@@ -8,26 +8,3 @@ This is a test image to check whether adding images work
 
 <img src="/alesskerbinek/FlightSimPanel/blob/main/NavCom/PCB/v1.0_Bottom.PNG" width="500"/>
 
-The directory structure is as follows:
-<pre>
-.
-├── Scratch         # Ideas and notes
-├── Hardware
-│    ├── NavCom     # VOR/Radio/ADF/XPNDR unit
-│    │    ├── PCB
-│    │    └── Case*
-│    ├── Audio*     # Audio Panel unit
-│    │    ├── PCB*
-│    │    └── Case*
-│    └── Autopilot* # Autopilot Control unit
-│         ├── PCB*
-│         └── Case*
-└── Software
-     ├── NavCom     # VOR/Radio/ADF/XPNDR unit
-     ├── Common     # Common files
-     ├── Audio*     # Audio Panel unit
-     └── Autopilot* # Autopilot Control unit
-     
-* - TODO
-</pre>
-
