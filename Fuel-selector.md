@@ -1,0 +1,1 @@
+One four position rotary switch only. This makes it questionable if it’s worth having it as a separate unit. Or could be just an external output for another unit (Master Switches). Two inputs could be enough (00=off, 01=right, 10=left, 11=both).
