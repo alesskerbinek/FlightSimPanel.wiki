@@ -14,3 +14,12 @@ LEDs are optional. Maybe we don't need it because there is already autopilot ann
 
 We need to discuss whether we add button for BC or TRK. Check [planecommand.com/commands/](https://planecommand.com/commands/) and confirm with X-Plane 11 interface for supported modes!
 
+### PCB
+
+* 15 LED outputs via 2 3to8 decoders (4 outputs, same as NavCom)
+* 14 Button inputs via 2 8to3 priority encoders (6 inputs)
+* 3 rotary encoders - 2 rotary, 1 scroll (6 inputs)
+* LEDs are square through hole
+* Buttons are standard 5x5mm or 12x12mm modified for SMD mounting
+* Technically there is same schematics but different PCB for Autopilot and AudioPanel
+
