@@ -43,22 +43,22 @@ This sentence is used for requesting unit's factory set attributes. It takes no 
 
 Format:
 
-$PINIT,GET*30\<\CR\>\<LF\>
+`$PINIT,GET*30<CR><LF>`
 
 ### Set
 This sentence is used during manufacturing process for setting factory attributes. It takes input parameters
 
 Format:
 
-$PINIT,SET,\<serial\>,\<unit_type\>*\<CRC\>\<CR\>\<LF\>
+`$PINIT,SET,<serial>,<unit_type>*<CRC><CR><LF>`
 
 Examples:
 
-$PINIT,SET,2904,1*1A\<CR\>\<LF\> - COM
+`$PINIT,SET,2904,1*1A<CR><LF>` - COM
 
-$PINIT,SET,,2*16\<CR\>\<LF\> - VOR
+`$PINIT,SET,,2*16<CR><LF>` - VOR
 
-$PINIT,SET,2022,*26\<CR\>\<LF\> - serial 2022
+`$PINIT,SET,2022,*26<CR><LF>` - serial 2022
 
 ## PFACT
 ### Set
@@ -66,7 +66,7 @@ This sentence is used for resting the unit to factory defaults. It takes no inpu
 
 Format:
 		
-$PFACT,SET*2E\<CR\>\<LF\>
+`$PFACT,SET*2E<CR><LF>`
 
 ## PSYS0
 ### Get
@@ -74,25 +74,25 @@ This sentence is used for requesting unit's system telemetry. It takes no input 
 
 Format:
 		
-$PSYS0,GET*43\<CR\>\<LF\>
+`$PSYS0,GET*43<CR><LF>`
 
 ## Debug and Error sentences
 These sentences are being output from unit for testing and development purposes.
 
 ### Debug
-$PMDBG,NavCom unit started,v0.9.0\<CR\>\<LF\>
+`$PMDBG,NavCom unit started,v0.9.0<CR><LF>`
 
 ### Error
-$PMERR,NMEA,size error - max 82\<CR\>\<LF\>
+`$PMERR,NMEA,size error - max 82<CR><LF>`
 
 ## Testing sentence examples
 Following sentences can be used for testing units border case performance.
 
 ### Wrong CRC		
-$PINIT,GET*00\<CR\>\<LF\>
+`$PINIT,GET*00<CR><LF>`
 
 ### Too many fields		
-$PINIT,GET,,,,,,,,,,,,,,,,,,,,,,,,,,,,,*00\<CR\>\<LF\>
+`$PINIT,GET,,,,,,,,,,,,,,,,,,,,,,,,,,,,,*00<CR><LF>`
 
 ### Oversize
-$PINIT,GET,12345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890*00\<CR\>\<LF\>
+`$PINIT,GET,12345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890*00<CR><LF>`
