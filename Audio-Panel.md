@@ -8,4 +8,4 @@ Requirements:
 
 We can add additional potentiometer for Volume to achive symetric look. But it has to have some function.
 
-X-Plane supports 8 audio channels that can be monitored or muted: COM1/2, NAV 1/2, ADF 1/2, DME, and markers [https://planecommand.com/commands/]
+X-Plane supports 8 audio channels that can be monitored or muted: COM1/2, NAV 1/2, ADF 1/2, DME, and markers: [planecommand.com/commands/](https://planecommand.com/commands/)
