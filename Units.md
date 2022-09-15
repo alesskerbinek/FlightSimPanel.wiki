@@ -32,5 +32,6 @@ Radio/VOR/ADF/XPNDR use same PCB with following inputs/outputs: 14x7segment digi
 * Besides programming and I2C port ESP32 has 21 GPIO pins that can be used for reading buttons, switches or driving LEDs, indicators.
 * Communication between MCC and UCs might be I2C. Where MCC acts as master and polls data from UCs.Polling rate should be at least 10ms. At 10 slave units this means each units is polled every 100ms (10 Hz).
 * Communication between MCC and UCs might as well be wireless (BT or WiFi?) This should improve the communication speed and simplify the protocol (two way simultaneous comm). MCC should probably act as TCP/UDP Server.
+* There is another architectural option with no MCC. In such case UCs connects to same WiFi as Simulator which broadcasts UDP datagrams directly to UCs. UCs send datagrams to simulator to perform actions. X-Plane supports this. Check Software part.
 * You can probably use the same PCB for Radio, VOR, ADF and XPNDR. And another one for Audio panel and Autopilot.
 * Audio/AP: 14x btn (8 input), 15x LED (4 output), 2x potentiometer (2 input) or 2x rotary encoder (6 input).
