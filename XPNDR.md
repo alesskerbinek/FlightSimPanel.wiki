@@ -11,6 +11,4 @@ Requirements:
 | 1x | output | 4 Digit 7-segment display | Active Squawk |
 | 1x | output | 3 Digit 7-segment display | Current mode |
 
-Requirements:
-
 Instead of a rotary encoder we could add 10 numeric buttons, but that would require additional PCB.
