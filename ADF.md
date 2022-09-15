@@ -1,0 +1,10 @@
+The purpose of this unit is to simulate the VOR/LOC receivers like:
+* [KR 87](https://www.bendixking.com/en/products/nc/navigation-and-communication/kr-87) by Bendix King
+
+Requirements:
+
+| No | Type | Item | Function |
+| --- | --- | --- | --- |
+| 1x | input | Rotary Encoder with push button | Frequency select |
+| 3x | input | Pushbutton | Switch, FLT/TMR, SET/RST |
+| 2x | output | 4 Digit 7-segment display | Active and Standby frequency |
