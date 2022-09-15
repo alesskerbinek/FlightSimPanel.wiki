@@ -50,7 +50,7 @@ This sentence is used during manufacturing process for setting factory attribute
 
 Format:
 
-`$PINIT,SET,<serial>,<unit_type>*<CRC><CR><LF>`
+`$PINIT,SET,<serial>,<unit_type>*<CSUM><CR><LF>`
 
 Examples:
 
@@ -77,7 +77,7 @@ Format:
 `$PSYS0,GET*43<CR><LF>`
 
 ## Debug and Error sentences
-These sentences are being output from unit for testing and development purposes.
+These sentences are being output from unit for testing and development purposes. These sentences does not contain checksum.
 
 ### Debug
 `$PMDBG,NavCom unit started,v0.9.0<CR><LF>`
@@ -88,7 +88,7 @@ These sentences are being output from unit for testing and development purposes.
 ## Testing sentence examples
 Following sentences can be used for testing units border case performance.
 
-### Wrong CRC		
+### Wrong CSUM
 `$PINIT,GET*00<CR><LF>`
 
 ### Too many fields		
