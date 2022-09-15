@@ -1,23 +1,3 @@
-# General
-
-* Each Unit has it’s own Unit Controller (UC) which handles inputs and outputs and communicates with the main console controller.
-* The Main Console Controller (MCC) establishes WiFi AccessPoint to which Simulator (software on PC) sends UDP packets with flight data.
-* MCC acts as a HID (Human interface device) and is connected to the PC with a USB cable.
-* USB is at the same time the source of power for the whole Console.
-* MCC might need to be constructed by two individual microcontrollers. One handling Access Point and the other HID.
-* Microcontrollers used on MCC and UCs might be ESP32 (WROOM 32D)
-* Communication between MCC and UCs might be I2C. Where MCC acts as master and polls data from UCs.Polling rate should be at least 10ms. At 10 slave units this means each units is polled every 100ms (10 Hz).
-* Communication between MCC and UCs might as well be wireless (BT or WiFi?) This should improve the communication speed and simplify the protocol (two way simultaneous comm). MCC should probably act as TCP/UDP Server.
-* You can probably use the same PCB for Radio, VOR, ADF and XPNDR. And another one for Audio panel and Autopilot.
-* Audio/AP: 14x btn (8 input), 15x LED (4 output), 2x potentiometer (2 input) or 2x rotary encoder (6 input).
-* Com/Nav/Adf/Xpndr: 14x7segment digit (12 output), 2x rotary encoder (6 input) + 3 btn (3 input) or 1x rotary encoder (3 input) + 6 btn (6 input)
-* For switch/gear units there could be two perpendicular PCB being hold together by detachable ladder connector like in the table below:
-
-|  |  |  |  |  |  |  |  |  |  |  |  |
-| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| + | G | + | + | G | + | + | G | + | + | G | + |
-| 1 | G | 2 | 3 | G | 4 | 5 | G | 6 | 7 | G | 8 |
-
 # Hardware
 
 ## Housing
