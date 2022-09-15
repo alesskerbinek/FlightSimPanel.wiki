@@ -22,14 +22,14 @@ Radio/VOR/ADF/XPNDR use same PCB with following inputs/outputs: 14x7segment digi
 * Each unit has to be able to be used individually.
 * Each unit has to be able to be used with any other unit or any number of other units.
 
-## Old principle
-
+## Technical details
 * Each Unit has it’s own Unit Controller (UC) which handles inputs and outputs and communicates with the main console controller.
 * The Main Console Controller (MCC) establishes WiFi AccessPoint to which Simulator (software on PC) sends UDP packets with flight data.
 * MCC acts as a HID (Human interface device) and is connected to the PC with a USB cable.
 * USB is at the same time the source of power for the whole Console.
 * MCC might need to be constructed by two individual microcontrollers. One handling Access Point and the other HID.
-* Microcontrollers used on MCC and UCs might be ESP32 (WROOM 32D)
+* Microcontrollers used on MCC and UCs are ESP32 (WROOM 32D)
+* Besides programming and I2C port ESP32 has 21 GPIO pins that can be used for reading buttons, switches or driving LEDs, indicators.
 * Communication between MCC and UCs might be I2C. Where MCC acts as master and polls data from UCs.Polling rate should be at least 10ms. At 10 slave units this means each units is polled every 100ms (10 Hz).
 * Communication between MCC and UCs might as well be wireless (BT or WiFi?) This should improve the communication speed and simplify the protocol (two way simultaneous comm). MCC should probably act as TCP/UDP Server.
 * You can probably use the same PCB for Radio, VOR, ADF and XPNDR. And another one for Audio panel and Autopilot.
