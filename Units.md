@@ -1,11 +1,11 @@
 ## Units currently in development:
-* [Radio](Radio unit/)
+* [Radio](Radio-unit/)
 * [VOR](VOR/)
 * [ADF](ADF/)
 * [XPNDR](XPNDR/)
 
 ## Ideas for the future:
-* [Audio Panel](Audio_Panel/)
+* [Audio Panel](Audio-Panel/)
 * [Autopilot](Autopilot/)
 * [DME](DME/)
 * [Master Switches](Master_Switches/)
