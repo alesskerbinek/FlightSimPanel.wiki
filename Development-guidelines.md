@@ -23,23 +23,15 @@ POTENTIOMETER 2 OK (remove C3 & C4, replace R11-R14 to extend range*)
 
 ## Components
 
+CABLE WRAP
+* https://www.aliexpress.com/item/4001288899423.html
+
 HEADERS & PINS KITS
-* https://www.aliexpress.com/item/32734473032.html (2x1€)
 * https://www.aliexpress.com/item/1005001489545874.html (3.50€)
 * https://www.aliexpress.com/item/32865507705.html (4.50€)
 
 THUMBSCREWS
 * https://www.aliexpress.com/item/1005003360727479.html (9€)
-
-NUTS
-
-Square Nut
-* https://www.aliexpress.com/item/4000830906539.html (6€)
-* https://www.aliexpress.com/item/1005003784236184.html (10€)
-
-Brass Hot Melt Insert Knurled Nut
-* https://www.aliexpress.com/item/1005003582355741.html (3.50€)
-* https://www.aliexpress.com/item/1005003204237600.html (2€)
 
 SMD TACTILE PUSH BUTTON
 * [https://www.aliexpress.com/item/1005003041891179.html](https://www.aliexpress.com/item/1005003041891179.html?spm=a2g0o.productlist.0.0.92c64e8fQaSzxJ&algo_pvid=a4a76a72-9918-41a8-8fa5-37678fa06077&algo_exp_id=a4a76a72-9918-41a8-8fa5-37678fa06077-21&pdp_ext_f=%7B%22sku_id%22%3A%2212000023407710891%22%7D&pdp_npi=2%40dis%21EUR%212.72%212.45%21%21%21%21%21%402101e9cf16594737045321389e33e8%2112000023407710891%21sea)
@@ -54,13 +46,6 @@ BUTTON HATS
 * https://www.aliexpress.com/item/4000190572901.html
 * https://www.aliexpress.com/item/4000190580086.html
 * https://www.aliexpress.com/item/4000197431518.html
-
-SCROLL WHEEL & ENCODER
-* https://www.aliexpress.com/item/1005003742426118.html (7.5€)
-* https://www.aliexpress.com/item/1005002782111347.html (3€)
-
-LEDs
-* [https://www.aliexpress.com/item/1005003810382519.html](https://www.aliexpress.com/item/1005003810382519.html?spm=a2g0o.productlist.0.0.1d13176bKjwFPp&algo_pvid=25491b14-45ea-47fe-ae06-14d1acb1baab&algo_exp_id=25491b14-45ea-47fe-ae06-14d1acb1baab-0&pdp_ext_f=%7B%22sku_id%22%3A%2212000027242795603%22%7D&pdp_npi=2%40dis%21EUR%21%211.44%21%21%210.71%21%21%402101d64d16572648426165674e7559%2112000027242795603%21sea) (2)
 
 SWITCH
 Rocker Switch
