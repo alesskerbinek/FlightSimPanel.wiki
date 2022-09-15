@@ -4,6 +4,8 @@
 * [ADF](ADF/)
 * [XPNDR](XPNDR/)
 
+* Radio/VOR/ADF/XPNDR use same PCB with following inputs/outputs: 14x7segment digit (12 output), 2x rotary encoder (6 input) + 3 btn (3 input) or 1x rotary encoder (3 input) + 6 btn (6 input)
+
 ## Ideas for the future:
 * [Audio Panel](Audio-Panel/)
 * [Autopilot](Autopilot/)
@@ -32,4 +34,3 @@
 * Communication between MCC and UCs might as well be wireless (BT or WiFi?) This should improve the communication speed and simplify the protocol (two way simultaneous comm). MCC should probably act as TCP/UDP Server.
 * You can probably use the same PCB for Radio, VOR, ADF and XPNDR. And another one for Audio panel and Autopilot.
 * Audio/AP: 14x btn (8 input), 15x LED (4 output), 2x potentiometer (2 input) or 2x rotary encoder (6 input).
-* Com/Nav/Adf/Xpndr: 14x7segment digit (12 output), 2x rotary encoder (6 input) + 3 btn (3 input) or 1x rotary encoder (3 input) + 6 btn (6 input)
