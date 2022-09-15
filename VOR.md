@@ -6,8 +6,11 @@ Requirements:
 
 | No | Type | Item | Function |
 | --- | --- | --- | --- |
-| 2x | input | Rotary Encoders with push button | Frequency and OBS |
-| 1x | input | Pushbutton | Switch |
-| 4x | output | 3 Digit 7-segment display | Active and Standby frequency |
+| 1x | input | Rotary Encoder with push button | Squawk select |
+| 6x | input | Pushbuttons | OFF, SBY, ON, ALT, IDENT, VFR |
+| 1x | output | 4 Digit 7-segment display | Active Squawk |
+| 1x | output | 3 Digit 7-segment display | Current mode |
 
-Right rotary changes standy by frequency, clicking changes between MHz and kHz sections. Left rotary changes OBS setting and momentarily shows OBS value instead of standy frequency. Clicking left rotary toggles between OBS and standy frequency display. After timeout (5s) standby frequency is shown (or maybe not???). If rotating right rotary while OBS value displayed, show standby frequency instead.
+Requirements:
+
+Instead of a rotary encoder we could add 10 numeric buttons, but that would require additional PCB.
