@@ -35,6 +35,10 @@ Most GPS manufacturers include special messages in addition to the standard NMEA
 
 Source: [Wikipedia](https://en.wikipedia.org/wiki/NMEA_0183)
 
+# Checksum
+
+For testing checksum algorithms or test sentence genration the following website can be used: [nmeachecksum.eqth.net](https://nmeachecksum.eqth.net/).
+
 # FlightSimPanel Configuration protocol sentences
 
 ## PINIT
