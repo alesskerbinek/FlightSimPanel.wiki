@@ -11,3 +11,12 @@ Requirements:
 | 1x | input | Pull/push button | Carburetor heat |
 
 
+Commands:
+* sim/flight_controls/flaps_up | Flaps up a notch.
+* sim/flight_controls/flaps_down | Flaps down a notch.
+* sim/flight_controls/landing_gear_down | Landing gear down.
+* sim/flight_controls/landing_gear_up | Landing gear up.
+* sim/flight_controls/landing_gear_emer_on | Landing gear emergency override down.
+* sim/flight_controls/landing_gear_emer_off | Landing gear emergency override off.
+* sim/engines/carb_heat_off | Carb heat off.
+* sim/engines/carb_heat_on | Carb heat on.
