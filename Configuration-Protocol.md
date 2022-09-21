@@ -80,6 +80,24 @@ Format:
 		
 `$PSYS0,GET*43<CR><LF>`
 
+## PWIFI
+### Get
+
+This sentence is used for reading Network/WiFi connection settings.
+
+Format:
+
+`$PWIFI,GET*3B<CR><LF>`
+
+## PWIFI
+### Get
+
+This sentence is used for setting Network/WiFi connection parameters.
+
+Format:
+
+`$PWIFI,SET,ZANDAnet,Kra*******va7,2000,192.168.8.129,49000*3c<CR><LF>`
+
 ## Debug and Error sentences
 These sentences are being output from unit for testing and development purposes. These sentences does not contain checksum.
 
