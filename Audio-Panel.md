@@ -23,3 +23,20 @@ Datarefs:
 * etc. (there is more)
 
 [developer.x-plane.com/datarefs/](https://developer.x-plane.com/datarefs/)
+
+Commands:
+* sim/audio_panel/transmit_audio_com1
+* sim/audio_panel/transmit_audio_com2
+* sim/audio_panel/monitor_audio_com1_off | on | toggle
+* sim/audio_panel/monitor_audio_com2_off | on | toggle
+* sim/audio_panel/monitor_audio_nav1_off | on | toggle
+* sim/audio_panel/monitor_audio_nav2_off | on | toggle
+* sim/audio_panel/monitor_audio_adf1_off | on | toggle
+* sim/audio_panel/monitor_audio_adf2_off | on | toggle
+* sim/audio_panel/monitor_audio_dme_off | on | toggle
+* sim/audio_panel/monitor_audio_mkr_off | on | toggle
+* sim/annunciator/marker_beacon_mute_or_off
+* sim/annunciator/marker_beacon_sens_hi
+* sim/annunciator/marker_beacon_sens_lo
+
+[siminnovations.com/xplane/command/](http://siminnovations.com/xplane/command/)
