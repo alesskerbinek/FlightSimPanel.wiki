@@ -90,7 +90,7 @@ Format:
 `$PWIFI,GET*3B<CR><LF>`
 
 ## PWIFI
-### Get
+### Set
 
 This sentence is used for setting Network/WiFi connection parameters.
 
