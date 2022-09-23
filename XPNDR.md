@@ -1,6 +1,7 @@
 The purpose of this unit is to simulate transponders like:
 * [GTX 327 ](https://www.garmin.com/en-US/p/124) by Garmin
 * [TT 31](https://www.trig-avionics.com/product/stack-transponder-2/) by Trig
+* [KT 76C](https://www.seam-avionic.com/pdf/1br30nmppo.pdf) by Bendix King
 
 Requirements:
 
