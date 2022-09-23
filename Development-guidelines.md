@@ -90,7 +90,39 @@ DISPLAY
 
 TBD (coding conventions)
 
-Check:
+## X-Plane protocols
+
+### DATA0
+
+### DREF0
+
+All message has to 5+4+500 bytes long. Fro example if Dtaref_string is 50 characters long, you add 450 spaces to the end. The 510 character has to be NULL.
+
+| DREF0 | Value | Dataref_string | Ending_fields |
+
+Exp.: DREF0 00 A0 2A 46 | DREF0 | Value | xx xx /sim/cockpit2/radios/actuators/com1_standby_freuency_hz[0]
+
+Check: https://www.siminnovations.com/xplane/dataref/index.php
+
+### CHAR0
+
+Sending keyboard commands to X-Plane.
+
+| CHAR0 | Character |
+
+Exp.: CHAR0 xx
+
+### CMND0
+
+Sedn command to X-Plane
+
+| CMND0 | Command_string |
+
+Exp.: CMND0 /sim/flight_controls/landing_gear_down
+
+Check: https://www.siminnovations.com/xplane/commands/index.php
+
+### Additional resources
 * https://realsimcontrol.com/archive/code_archive.html
 * https://questions.x-plane.com/20760/where-can-i-get-x-plane-11-complete-udp-protocol
 * https://github.com/nasa/XPlaneConnect/wiki/Network-Information
