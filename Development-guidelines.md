@@ -110,11 +110,11 @@ Values are 4 byte encoded floats.
 
 ### DREF
 
-All message has to 5+4+500 bytes long. Fro example if Dtaref_string is 50 characters long, you add 450 spaces to the end. The 510 character has to be NULL.
+All message has to 5+4+500 bytes long. Fro example if Dtaref_string is 50 characters long, you add 450 spaces (char 0x20) to the end. The 510 character has to be NULL.
 
 | DREF0 | Value | Dataref_string | Ending_fields |
 
-Exp.: DREF0 00 A0 2A 46 | DREF0 | Value | xx xx /sim/cockpit2/radios/actuators/com1_standby_freuency_hz[0]
+Exp.: DREF0 00 A0 2A 46 /sim/cockpit2/radios/actuators/com1_standby_freuency_hz[0]
 
 Check: https://www.siminnovations.com/xplane/dataref/index.php
 
