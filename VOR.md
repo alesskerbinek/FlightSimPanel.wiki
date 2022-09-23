@@ -11,3 +11,5 @@ Requirements:
 | 4x | output | 3 Digit 7-segment display | Active and Standby frequency |
 
 Right rotary changes standy by frequency, clicking changes between MHz and kHz sections. Left rotary changes OBS setting and momentarily shows OBS value instead of standy frequency. Clicking left rotary toggles between OBS and standy frequency display. After timeout (5s) standby frequency is shown (or maybe not???). If rotating right rotary while OBS value displayed, show standby frequency instead.
+
+Or maybe the left rotary press has ON/OFF function?
