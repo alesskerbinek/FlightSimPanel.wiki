@@ -2,6 +2,8 @@ The purpose of this unit is to simulate the Radio communication transceivers lik
 * [KY 196A](https://www.aircraftspruce.eu/king-ky-196a-com-28v.htm) by Bendix King
 * [TY 96](https://www.trig-avionics.com/product/stack-radio/) by Trig
 
+<img src="https://raw.githubusercontent.com/alesskerbinek/FlightSimPanel/main/Docu/Resource/Trig_TY96.png" alt="Trig TY 96" width="600" />
+
 Requirements:
 
 | No | Type | Item | Function |
