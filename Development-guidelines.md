@@ -92,7 +92,7 @@ TBD (coding conventions)
 
 ## X-Plane protocols
 
-### DATA0
+### DATA
 
 X-Plane output:
 
@@ -100,7 +100,15 @@ X-Plane output:
 
 Exp.: DATA< 61 00 00 00 xx xx xx xx xx xx xx xx 62 00 00 00 xx xx xx xx xx xx xx xx ...
 
-### DREF0
+For sending data to X-Plane we use the same format except the DATA< is replaced with DATA0.
+
+Values are 4 byte encoded floats.
+
+00 00 00 00 = 0 - also bool false
+00 00 80 3F = 1 - also bool true
+00 C0 79 C4 = -999 - empty parameter, do not change
+
+### DREF
 
 All message has to 5+4+500 bytes long. Fro example if Dtaref_string is 50 characters long, you add 450 spaces to the end. The 510 character has to be NULL.
 
@@ -110,7 +118,7 @@ Exp.: DREF0 00 A0 2A 46 | DREF0 | Value | xx xx /sim/cockpit2/radios/actuators/c
 
 Check: https://www.siminnovations.com/xplane/dataref/index.php
 
-### CHAR0
+### CHAR
 
 Sending keyboard commands to X-Plane.
 
@@ -118,7 +126,7 @@ Sending keyboard commands to X-Plane.
 
 Exp.: CHAR0 xx
 
-### CMND0
+### CMND
 
 Sedn command to X-Plane
 
