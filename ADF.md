@@ -1,4 +1,4 @@
-The purpose of this unit is to simulate the VOR/LOC receivers like:
+The purpose of this unit is to simulate the ADF receivers like:
 * [KR 87](https://www.bendixking.com/en/products/nc/navigation-and-communication/kr-87) by Bendix King
 
 Requirements:
