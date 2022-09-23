@@ -94,6 +94,12 @@ TBD (coding conventions)
 
 ### DATA0
 
+X-Plane output:
+
+| DATA< | Index | 8_x_4B_of_data | Next_index | Next_8_x_4B_of_data |
+
+Exp.: DATA< 61 00 00 00 xx xx xx xx xx xx xx xx 62 00 00 00 xx xx xx xx xx xx xx xx ...
+
 ### DREF0
 
 All message has to 5+4+500 bytes long. Fro example if Dtaref_string is 50 characters long, you add 450 spaces to the end. The 510 character has to be NULL.
