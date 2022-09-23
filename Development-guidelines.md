@@ -120,7 +120,7 @@ Sedn command to X-Plane
 
 Exp.: CMND0 /sim/flight_controls/landing_gear_down
 
-Check: https://www.siminnovations.com/xplane/commands/index.php
+Check: https://www.siminnovations.com/xplane/command/index.php
 
 ### Additional resources
 * https://realsimcontrol.com/archive/code_archive.html
