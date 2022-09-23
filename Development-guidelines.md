@@ -110,13 +110,26 @@ Values are 4 byte encoded floats.
 
 ### DREF
 
-All message has to 5+4+500 bytes long. Fro example if Dtaref_string is 50 characters long, you add 450 spaces (char 0x20) to the end. The 510 character has to be NULL.
+All message has to 5+4+500 bytes long. For example if Dtaref_string is 50 characters long, you add 450 spaces (char 0x20) to the end. The 509 character has to be NULL.
 
 | DREF0 | Value | Dataref_string | Ending_fields |
 
 Exp.: DREF0 00 A0 2A 46 /sim/cockpit2/radios/actuators/com1_standby_freuency_hz[0]
 
 Check: https://www.siminnovations.com/xplane/dataref/index.php
+
+DREF0+(4byte byte value)+dref_path+0+spaces to complete the whole message to 509 bytes
+DREF\00\00\00\80\3Fsim/cockpit/electrical/night_visi on_on\00
+
+char buffer[509];
+memset(buffer, 0x00, 509);
+memcpy(buffer, "DREF", 4);
+u.value = 10810;
+memcpy(&buffer[5], u.bytes, 4);
+memcpy(&buffer[9], "sim/cockpit/radios/nav1_freq_hz\0", 33);
+int sent = sendto(xpSocket, &buffer[0], 509, 0, (SOCKADDR*)&dest, sizeof(dest));
+
+IMPORTANT: https://github.com/dotsha747/libXPlane-UDP-Client/blob/master/src/libsrc/XPlaneUDPClient.cpp
 
 ### CHAR
 
@@ -147,3 +160,5 @@ Check: https://www.siminnovations.com/xplane/command/index.php
 * https://www.siminnovations.com/xplane/dataref/index.php
 * https://simvim.com/index.html
 * https://realsimcontrol.com/index.html
+
+Check out the instructions folder of your X-Plane install. In "X-Plane SPECS from Austin" the doc "Exchanging Data with X-Plane.rtfd" talks more about exchanging data via UDP.
