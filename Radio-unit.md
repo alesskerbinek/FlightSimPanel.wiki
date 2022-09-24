@@ -3,6 +3,7 @@ The purpose of this unit is to simulate the Radio communication transceivers lik
 * [TY 96](https://www.trig-avionics.com/product/stack-radio/) by Trig
 
 <img src="https://raw.githubusercontent.com/alesskerbinek/FlightSimPanel/main/Docu/Resource/Trig_TY96.png" alt="Trig TY 96" width="600" />
+<img src="https://raw.githubusercontent.com/alesskerbinek/FlightSimPanel/main/Docu/Resource/Garmin-Radio.png" alt="Trig TY 96" width="600" />
 
 Requirements:
 
