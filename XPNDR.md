@@ -3,6 +3,8 @@ The purpose of this unit is to simulate transponders like:
 * [TT 31](https://www.trig-avionics.com/product/stack-transponder-2/) by Trig
 * [KT 76C](https://www.seam-avionic.com/pdf/1br30nmppo.pdf) by Bendix King
 
+<img src="https://raw.githubusercontent.com/alesskerbinek/FlightSimPanel/main/Docu/Resource/GTX328.png" alt="Garmin GTX 328" width="600" />
+
 Requirements:
 
 | No | Type | Item | Function |
