@@ -1,6 +1,9 @@
 The purpose of this unit is to simulate the ADF receivers like:
 * [KR 87](https://www.bendixking.com/en/products/nc/navigation-and-communication/kr-87) by Bendix King
 
+<img src="https://raw.githubusercontent.com/alesskerbinek/FlightSimPanel/main/Docu/Resource/KR87.png" alt="King KR 87" width="600" />
+
+
 Requirements:
 
 | No | Type | Item | Function |
