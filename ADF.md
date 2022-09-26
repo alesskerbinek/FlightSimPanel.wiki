@@ -3,6 +3,7 @@ The purpose of this unit is to simulate the ADF receivers like:
 
 <img src="https://raw.githubusercontent.com/alesskerbinek/FlightSimPanel/main/Docu/Resource/KR87.png" alt="King KR 87" width="600" />
 
+KR 87 Manual: http://www.aeroclub-nuernberg.de/pdf-neu/ADF_KR_87.pdf
 
 Requirements:
 
