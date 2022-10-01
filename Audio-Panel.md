@@ -17,16 +17,24 @@ We can add additional potentiometer for Volume to achive symetric look. But it h
 X-Plane supports 8 audio channels that can be monitored or muted: COM1/2, NAV 1/2, ADF 1/2, DME, and markers: [planecommand.com/commands/](https://planecommand.com/commands/)
 
 Datarefs:
-* audio_selection_com1
-* audio_selection_com2
-* audio_selection_nav1
-* audio_selection_nav2
-* audio_selection_adf1
-* audio_selection_adf2
-* audio_dme_enabled
-* audio_marker_enabled
-* marker_audio_working
-* etc. (there is more)
+* sim/cockpit/switches/audio_panel_out	int	y	???	Settings for the com radio audio panel. 6=com1,7=com2
+* sim/cockpit2/radios/actuators/audio_com_selection	int	y	enum	6=com1,7=com2
+* sim/cockpit2/radios/actuators/audio_nav_selection	int	y	enum	0=nav1,1=nav2,2=adf1,3=adf2,9=none
+
+* sim/cockpit2/radios/actuators/audio_selection_com1	int	y	boolean	is com1 selected for listening
+* sim/cockpit2/radios/actuators/audio_selection_com2	int	y	boolean	is com2 selected for listening
+* sim/cockpit2/radios/actuators/audio_selection_nav1	int	y	boolean	is nav1 selected for listening
+* sim/cockpit2/radios/actuators/audio_selection_nav2	int	y	boolean	is nav2 selected for listening
+* sim/cockpit2/radios/actuators/audio_selection_adf1	int	y	boolean	is adf1 selected for listening
+* sim/cockpit2/radios/actuators/audio_selection_adf2	int	y	boolean	is adf2 selected for listening
+* sim/cockpit2/radios/actuators/audio_dme_enabled	int	y	boolean	Is DME audio enabled?  This only matters if the current selection has DME
+* sim/cockpit2/radios/actuators/audio_marker_enabled	int	y	boolean	Is audio for the marker beacons enabled?
+* sim/cockpit/radios/marker_audio_working	int	y	???	Suppresses Marker Audio
+* sim/cockpit/switches/marker_panel_out	int	y	???	Settings for the marker beacon audio panel
+
+* sim/cockpit/misc/outer_marker_lit	int	n	???	Is the outer marker beacon lit right now
+* sim/cockpit/misc/middle_marker_lit	int	n	???	Is the middle marker beacon lit right now
+* sim/cockpit/misc/inner_marker_lit	int	n	???	Is the inner marker beacon lit right now
 
 [developer.x-plane.com/datarefs/](https://developer.x-plane.com/datarefs/)
 
@@ -44,8 +52,6 @@ Commands:
 * sim/audio_panel/monitor_audio_mkr                  Monitor audio: MKR.
 
 * sim/annunciator/marker_beacon_mute                 Mute marker beacons.
-
-NEEDS INCOMING DATA TO SHOW WHAT IS CURRENTLY ENABLED !!!!!!!!!!!!!!!!!!!
 
 ???:
 * sim/audio_panel/transmit_audio_com1
