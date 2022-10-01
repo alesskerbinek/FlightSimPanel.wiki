@@ -13,3 +13,23 @@ Requirements:
 Right rotary changes standy by frequency, clicking changes between MHz and kHz sections. Left rotary changes OBS setting and momentarily shows OBS value instead of standy frequency. Clicking left rotary toggles between OBS and standy frequency display. After timeout (5s) standby frequency is shown (or maybe not???). If rotating right rotary while OBS value displayed, show standby frequency instead.
 
 Or maybe the left rotary press has ON/OFF function?
+
+Commands:
+
+* sim/radios/power_nav1_off                          Power NAV1 off.
+* sim/radios/power_nav1_on                           Power NAV1 on
+* sim/radios/stby_nav1_coarse_down                   NAV 1 standby coarse down.
+* sim/radios/stby_nav1_coarse_up                     NAV 1 standby coarse up.
+* sim/radios/stby_nav1_fine_down                     NAV 1 standby fine down.
+* sim/radios/stby_nav1_fine_up                       NAV 1 standby fine up.
+* sim/radios/nav1_standy_flip                        NAV 1 flip standby.
+
+* same for nav2
+
+* sim/radios/obs1_down                               OBS 1 down.
+* sim/radios/obs1_up                                 OBS 1 up.
+
+* same for obs2 
+
+* sim/radios/obs_HSI_down                            OBS HSI down.
+* sim/radios/obs_HSI_up                              OBS HSI up.
