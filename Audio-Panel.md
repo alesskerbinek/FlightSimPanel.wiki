@@ -31,6 +31,23 @@ Datarefs:
 [developer.x-plane.com/datarefs/](https://developer.x-plane.com/datarefs/)
 
 Commands:
+
+* sim/audio_panel/transmit_audio_com1                Transmit audio: COM1.
+* sim/audio_panel/transmit_audio_com2                Transmit audio: COM2.
+* sim/audio_panel/monitor_audio_com1                 Monitor audio: COM1.
+* sim/audio_panel/monitor_audio_com2                 Monitor audio: COM2.
+* sim/audio_panel/monitor_audio_nav1                 Monitor audio: NAV1.
+* sim/audio_panel/monitor_audio_nav2                 Monitor audio: NAV2.
+* sim/audio_panel/monitor_audio_adf1                 Monitor audio: ADF2.
+* sim/audio_panel/monitor_audio_adf2                 Monitor audio: ADF2.
+* sim/audio_panel/monitor_audio_dme                  Monitor audio: DME.
+* sim/audio_panel/monitor_audio_mkr                  Monitor audio: MKR.
+
+* sim/annunciator/marker_beacon_mute                 Mute marker beacons.
+
+NEEDS INCOMING DATA TO SHOW WHAT IS CURRENTLY ENABLED !!!!!!!!!!!!!!!!!!!
+
+???:
 * sim/audio_panel/transmit_audio_com1
 * sim/audio_panel/transmit_audio_com2
 * sim/audio_panel/monitor_audio_com1_off | on | toggle
