@@ -158,6 +158,7 @@ Check: https://www.siminnovations.com/xplane/command/index.php
 * https://developer.x-plane.com/article/pluginsandobjects/ - CMND
 * https://developer.x-plane.com/2009/04/datarefs-vs-commands-iii-what-is-my-command-doing/
 * https://www.siminnovations.com/xplane/dataref/index.php
+* https://www.siminnovations.com/xplane/command/index.php
 * https://simvim.com/index.html
 * https://realsimcontrol.com/index.html
 
