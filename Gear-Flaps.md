@@ -20,3 +20,7 @@ Commands:
 * sim/flight_controls/landing_gear_emer_off | Landing gear emergency override off.
 * sim/engines/carb_heat_off | Carb heat off.
 * sim/engines/carb_heat_on | Carb heat on.
+
+WE NEED SOMEHOW TO KNOW WHAT IS THE STATUS OF GEAR AND FLAPS FOR INDICATORS.
+
+For Carb Heat we can send the command every couple of seconds to avoid mismatch between switch position and status in x-plane.
