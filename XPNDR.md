@@ -15,3 +15,21 @@ Requirements:
 | 1x | output | 3 Digit 7-segment display | Current mode |
 
 Instead of a rotary encoder we could add 10 numeric buttons, but that would require additional PCB.
+
+Commands:
+
+* sim/transponder/transponder_off                    Transponder off.
+* sim/transponder/transponder_standby                Transponder standby.
+* sim/transponder/transponder_on                     Transponder on.
+* sim/transponder/transponder_alt                    Transponder alt.
+
+* sim/transponder/transponder_ident                  Transponder ID.
+
+* sim/transponder/transponder_thousands_down         Transponder thousands down.
+* sim/transponder/transponder_thousands_up           Transponder thousands up.
+* sim/transponder/transponder_hundreds_down          Transponder hundreds down.
+* sim/transponder/transponder_hundreds_up            Transponder hundreds up.
+* sim/transponder/transponder_tens_down              Transponder tens down.
+* sim/transponder/transponder_tens_up                Transponder tens up.
+* sim/transponder/transponder_ones_down              Transponder ones down.
+* sim/transponder/transponder_ones_up                Transponder ones up.
