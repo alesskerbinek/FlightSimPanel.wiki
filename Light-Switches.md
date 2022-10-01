@@ -29,3 +29,9 @@ Commands:
 * sim/fuel/fuel_pumps_on                             Fuel pumps on.
 * sim/fuel/fuel_pumps_off                            Fuel pumps off.
 
+* sim/fuel/fuel_selector_none                        Set fuel selector to none (shut off).
+* sim/fuel/fuel_selector_lft                         Set fuel selector to left tanks.
+* sim/fuel/fuel_selector_ctr                         Set fuel selector to center tanks.
+* sim/fuel/fuel_selector_rgt                         Set fuel selector to right tanks.
+* sim/fuel/fuel_selector_all                         Set fuel selector to all tanks.
+
