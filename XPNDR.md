@@ -16,6 +16,11 @@ Requirements:
 
 Instead of a rotary encoder we could add 10 numeric buttons, but that would require additional PCB.
 
+Datarefs:
+* sim/cockpit2/radios/actuators/transponder_code	int	y	transponder_code	Current Transponder code (0000-7777)
+* sim/cockpit2/radios/actuators/transponder_mode	int	y	enum	Transponder mode (off=0,stdby=1,on=2,test=3)
+* sim/cockpit2/radios/indicators/transponder_id	int	n	bool	Whether we are squawking ident right now.
+
 Commands:
 
 * sim/transponder/transponder_off                    Transponder off.
