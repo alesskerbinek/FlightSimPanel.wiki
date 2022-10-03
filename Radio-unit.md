@@ -23,11 +23,11 @@ Instead of rotary encoder we can add additional potentiometer for Volume. Check 
 | Unit | Type | Direction | String | Function |
 | --- | --- | --- | --- | --- |
 | Com 1 | DataRef | Read & Write | sim/cockpit2/radios/actuators/com1_frequency_hz_833 | Read active frequency and set Emergency frequency |
-| Com 1 | DataRef | Read | "sim/cockpit2/radios/actuators/com1_standby_frequency_hz_833" | Read standby frequency |
-| Com 1 | Command | Write | "sim/radios/com1_standy_flip" | Flip active and standby frequency |
-| Com 2 | DataRef | Read & Write | "sim/cockpit2/radios/actuators/com2_frequency_hz_833" | Read active frequency and set Emergency frequency |
-| Com 2 | DataRef | Read | "sim/cockpit2/radios/actuators/com2_standby_frequency_hz_833" | Read standby frequency |
-| Com 2 | Command | Write | "sim/radios/com2_standy_flip" | Flip active and standby frequency |
+| Com 1 | DataRef | Read | sim/cockpit2/radios/actuators/com1_standby_frequency_hz_833 | Read standby frequency |
+| Com 1 | Command | Write | sim/radios/com1_standy_flip | Flip active and standby frequency |
+| Com 2 | DataRef | Read & Write | sim/cockpit2/radios/actuators/com2_frequency_hz_833 | Read active frequency and set Emergency frequency |
+| Com 2 | DataRef | Read | sim/cockpit2/radios/actuators/com2_standby_frequency_hz_833 | Read standby frequency |
+| Com 2 | Command | Write | sim/radios/com2_standy_flip | Flip active and standby frequency |
 
 Check DataRefs:
 * sim/cockpit2/radios/actuators/com1_power	int	y	boolean	Com radio 1 off or on, 0 or 1.
