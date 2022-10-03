@@ -26,7 +26,9 @@ WE NEED SOMEHOW TO KNOW WHAT IS THE STATUS OF GEAR AND FLAPS FOR INDICATORS.
 DataRefs:
 * sim/flightmodel2/gear/deploy_ratio	float[10]	n	ratio	This is how far down the landing gear is.  0=up, 1= down
 * sim/aircraft/parts/acf_gear_deploy	float[10]	y	???	landing gear deployment, 0.0->1.0
-* WHAT ABOUT THE RED LIGHT???
+* sim/cockpit2/annunciators/gear_unsafe=0/1
+* sim/cockpit2/annunciators/gear_warning=0/1
+
 * sim/flightmodel2/controls/flap_handle_deploy_ratio	float	y	ratio	This is the ACTUAL FLAP deployment for overall flap system, in ratio, where 0.0 is flaps fully retracted, and 1.0 is flaps fully extended. You should probably use the deployment for flap set 1 or flap set 2 to deflect the surfaces though.  This takes into account that flaps deploy slowly, not instantaneously as the handle is dragged.
 * sim/flightmodel2/controls/flap1_deploy_ratio	float	y	ratio	This is the ACTUAL FLAP deployment for flap-set #1, in ratio, where 0.0 is flaps fully retracted, and 1.0 is flaps fully extended.
 * sim/flightmodel2/controls/flap2_deploy_ratio	float	y	ratio	This is the ACTUAL FLAP deployment for flap-set #2, in ratio, where 0.0 is flaps fully retracted, and 1.0 is flaps fully extended.
