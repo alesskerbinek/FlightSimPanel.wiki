@@ -29,7 +29,7 @@ DataRefs:
 * WHAT ABOUT THE RED LIGHT???
 * sim/flightmodel2/controls/flap_handle_deploy_ratio	float	y	ratio	This is the ACTUAL FLAP deployment for overall flap system, in ratio, where 0.0 is flaps fully retracted, and 1.0 is flaps fully extended. You should probably use the deployment for flap set 1 or flap set 2 to deflect the surfaces though.  This takes into account that flaps deploy slowly, not instantaneously as the handle is dragged.
 * sim/flightmodel2/controls/flap1_deploy_ratio	float	y	ratio	This is the ACTUAL FLAP deployment for flap-set #1, in ratio, where 0.0 is flaps fully retracted, and 1.0 is flaps fully extended.
-*sim/flightmodel2/controls/flap2_deploy_ratio	float	y	ratio	This is the ACTUAL FLAP deployment for flap-set #2, in ratio, where 0.0 is flaps fully retracted, and 1.0 is flaps fully extended.
+* sim/flightmodel2/controls/flap2_deploy_ratio	float	y	ratio	This is the ACTUAL FLAP deployment for flap-set #2, in ratio, where 0.0 is flaps fully retracted, and 1.0 is flaps fully extended.
 s
 
 For Carb Heat we can send the command every couple of seconds to avoid mismatch between switch position and status in x-plane.
