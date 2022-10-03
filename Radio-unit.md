@@ -29,7 +29,13 @@ Instead of rotary encoder we can add additional potentiometer for Volume. Check 
 | Com 2 | DataRef | Read | "sim/cockpit2/radios/actuators/com2_standby_frequency_hz_833" | Read standby frequency |
 | Com 2 | Command | Write | "sim/radios/com2_standy_flip" | Flip active and standby frequency |
 
-DataRefs:
+Check DataRefs:
 * sim/cockpit2/radios/actuators/com1_power	int	y	boolean	Com radio 1 off or on, 0 or 1.
 * sim/cockpit2/radios/actuators/com2_power	int	y	boolean	Com radio 2 off or on, 0 or 1.
 * sim/cockpit2/radios/actuators/audio_volume_com1	float	y	[0..1]	Audio level (0 is off, 1 is max) for com1 audio
+* sim/cockpit2/radios/actuators/audio_volume_com1
+* sim/cockpit2/radios/actuators/audio_volume_com2
+* sim/operation/sound/master_volume_ratio
+* sim/operation/sound/radio_volume_ratio
+
+
