@@ -75,6 +75,9 @@ SLIDE SWITCH FOR KLIXON REPLICA
 * https://www.aliexpress.com/item/4000030382277.html
 * https://www.aliexpress.com/item/32917612962.html
 
+OUTSIDE THREADED INSERT FOR KLIXON REPLICA
+* https://www.aliexpress.com/item/32817733610.html?spm=a2g0o.detail.1000023.11.7dde41fd1CsQog
+
 KNOBS
 * [https://www.aliexpress.com/item/1005001507847814.html](https://www.aliexpress.com/item/1005001507847814.html?spm=a2g0o.detail.1000014.30.29ad2ffbO25C9l&gps-id=pcDetailBottomMoreOtherSeller&scm=1007.40050.281175.0&scm_id=1007.40050.281175.0&scm-url=1007.40050.281175.0&pvid=699228cd-e66d-4339-a49e-0898e126aed7&_t=gps-id:pcDetailBottomMoreOtherSeller,scm-url:1007.40050.281175.0,pvid:699228cd-e66d-4339-a49e-0898e126aed7,tpp_buckets:668%232846%238115%232000&pdp_ext_f=%7B%22sku_id%22%3A%2212000016400443623%22%2C%22sceneId%22%3A%2230050%22%7D&pdp_npi=2%40dis%21EUR%21%210.38%21%21%21%21%21%402101d1b816588289895531238e4fda%2112000016400443623%21rec) (10 / 1.50€)
 * [https://www.aliexpress.com/item/32952809385.html](https://www.aliexpress.com/item/32952809385.html?spm=a2g0o.productlist.0.0.62b94992TvjyFl&algo_pvid=d6acdf0b-c709-489f-b66e-77a64dfecb96&algo_exp_id=d6acdf0b-c709-489f-b66e-77a64dfecb96-53&pdp_ext_f=%7B%22sku_id%22%3A%2212000029278791390%22%7D&pdp_npi=2%40dis%21EUR%21%2112.77%21%21%21%21%21%402101e9d216588292682188183e2cae%2112000029278791390%21sea) (6 / 14€)
