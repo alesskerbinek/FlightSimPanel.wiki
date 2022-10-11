@@ -13,9 +13,9 @@ POWER SUPPLY    OK
 PROGRAMMING     OK
 SW   1 - 5      OK
 7SEG 1 - 12     OK
-ROTARY ENC 1    OK
-ROTARY ENC 2    
-SW   6 - 8      OK (remove C3 & C4)
+ROTARY ENC 1    OK (with C5 & C6 = 200nF)
+ROTARY ENC 2    OK (with C3 & C4 = 200nF)
+SW   6 - 8      OK (with or without C3 & C4)
 POTENTIOMETER 1 NOT REQ 
 POTENTIOMETER 2 OK (remove C3 & C4, replace R11-R14 to extend range*)
 </pre>
