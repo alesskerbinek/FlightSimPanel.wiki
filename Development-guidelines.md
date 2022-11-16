@@ -51,8 +51,8 @@ SWITCH
 Rocker Switch
 * https://www.aliexpress.com/item/1005004608011059.html (21x15)
 * https://www.aliexpress.com/item/1005002816746500.html (15x10)
-* https://www.aliexpress.com/item/10000279516190.html (narrow)
-* https://www.aliexpress.com/item/10000283864446.html (double)
+* https://www.aliexpress.com/item/10000279516190.html (narrow - 0.56€ x10)
+* https://www.aliexpress.com/item/10000283864446.html (double - 0.72€ x2)
 
 One side spring return momentary toggle switch the other side fixed ON OFF (ON) (FLAPS)
 * https://www.aliexpress.com/item/32882093174.html (2€)
