@@ -2,7 +2,7 @@ The purpose of this unit is to simulate the aircraft master switches:
 
 Requirements:
 
-| No | Type | GPIO used | Item | Function |
+| No | Type | GPIOs used | Item | Function |
 | --- | --- | --- | --- | --- |
 | 1x | input | 1 | Pull/push button | Parking brake |
 | 1x | input | 2 | Dual switch | Master switch |
