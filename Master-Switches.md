@@ -2,13 +2,13 @@ The purpose of this unit is to simulate the aircraft master switches:
 
 Requirements:
 
-| No | Type | Item | Function |
-| --- | --- | --- | --- |
-| 1x | input | Pull/push button | Parking brake |
-| 1x | input | Dual switch | Master switch |
-| 1x | input | 5 position KeyLock-Rotary | Ignition |
-| 1x | input | Potentiometer | Panel brightnes |
-| 1x | input | Rocker switch | Avionics Master |
+| No | Type | GPIO used | Item | Function |
+| --- | --- | --- | --- | --- |
+| 1x | input | 1 | Pull/push button | Parking brake |
+| 1x | input | 2 | Dual switch | Master switch |
+| 1x | input | 4 (3) | 5 position KeyLock-Rotary | Ignition |
+| 1x | input | 1 | Potentiometer | Panel brightnes |
+| 1x | input | 1 | Rocker switch | Avionics Master |
 
 For Master switches, Lights switches and Gear & Flaps units there could be two perpendicular PCB being hold together by detachable ladder connector like in the table below:
 
