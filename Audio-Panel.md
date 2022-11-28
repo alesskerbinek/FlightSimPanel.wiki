@@ -1,5 +1,5 @@
 The purpose of this unit is to simulate the Audio panel like:
-* [GMA 340](https://www.garmin.com/sl-SI/p/93) by Garmin
+* [GMA 350](https://www.garmin.com/en-US/p/64297) by Garmin
 * [AeroPanel 100](https://www.bendixking.com/en/products/audio/audio-panels-accessories/aeropanel) by Bendix King
 * [TMA 45](https://www.trig-avionics.com/product/audio-panel/) by Trig
 
