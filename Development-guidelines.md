@@ -8,6 +8,8 @@
 ## PCB
 
 ### TESTING
+
+PCB v1
 <pre>
 POWER SUPPLY    OK
 PROGRAMMING     OK
@@ -20,6 +22,17 @@ POTENTIOMETER 1 NOT REQ
 POTENTIOMETER 2 OK (remove C3 & C4, replace R11-R14 to extend range*)
 </pre>
 
+PCB v2
+<pre>
+POWER SUPPLY    OK
+PROGRAMMING     OK
+SW   1 - 5      OK
+7SEG 1 - 12     OK
+ROTARY ENC 1    OK (without C5 & C6)
+ROTARY ENC 2    OK (without C3 & C4)
+SW   6 - 8      OK (without C3 & C4)
+LED5            OK (HIGH and LOW just before programming)
+</pre>
 
 ## Components
 
