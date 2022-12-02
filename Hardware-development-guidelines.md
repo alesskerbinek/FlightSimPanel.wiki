@@ -7,7 +7,7 @@ TODO
 * For bolting we use thumbscrews.
 * There will probably need to be different raster of holes for vertical and horizontal direction. For units that can be oriented in both directions (fuel?) we can use oval holes or multiple holes. 
 
-## TESTING
+## Testing
 
 PCB v1
 <pre>
