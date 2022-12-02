@@ -134,7 +134,7 @@ Examples:
 
 `uint32_t m_uiLoopCnt; // member unsigned int`
 
-`bool m_bIsSimConnected; // member boolean
+`bool m_bIsSimConnected; // member boolean`
 
 `std::queue<xplane::UdpDatagram> m_qTX; // member queue`
 
