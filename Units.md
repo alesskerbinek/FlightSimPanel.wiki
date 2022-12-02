@@ -4,7 +4,10 @@
 * [ADF](ADF/)
 * [XPNDR](XPNDR/)
 
-Radio/VOR/ADF/XPNDR use same PCB with following inputs/outputs: 14x7segment digit (12 output), 2x rotary encoder (6 input) + 3 btn (3 input) or 1x rotary encoder (3 input) + 6 btn (6 input)
+Radio/VOR/ADF/XPNDR use same PCB with following inputs/outputs:
+* 14 digit 7-segment-display (using 8 outputs for data bus and 4 for digit select), 
+* 2 rotary encoders (6 inputs) and 3 tactile pushbuttons (3 inputs) or,
+* 1 rotary encoder (3 inputs) and 6 buttons (6 inputs).
 
 ## Ideas for the future:
 * [Audio Panel](Audio-Panel/)
