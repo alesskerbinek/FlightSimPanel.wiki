@@ -107,7 +107,42 @@ DISPLAY
 
 # Software
 
-TBD (coding conventions)
+When developing the software we keep in mind following conventions and coding styles:
+
+* Code has to be divided into classes,
+* each class should be in separate file,
+* classes should be short and simple to increase readability. The goal is to keep it below 300 lines per file, it's fine it's below 400 and 500 is max.
+* all parts of code has to be executed in at least one program flow path - no unreachable/dead code,
+* use UpperCamelCase for object names,
+* member variables (private, protected, private etc.) must have prefix m_ (see examples below)
+* all variables has to have additional prefix (if member, just after m_) indicating variable's type:
+
+| prefix | data type |
+| -- | -- |
+| b | boolean (bool) |
+| i | all signed integers (int, int8_t, int32_t...) |
+| ui | all unsigned integers (uint, uint8_t, uint32_t...) |
+| c | char |
+| a | array |
+| p | pointer |
+| e | enums |
+| s | structures |
+
+...and similar for less common types
+
+Examples:
+
+`uint32_t m_uiLoopCnt; // member unsigned int`
+
+`bool m_bIsSimConnected; // member boolean
+
+`std::queue<xplane::UdpDatagram> m_qTX; // member queue`
+
+`std::array<char, MAX_NMEA_SIZE + 20> m_acReceive; // member array of chars`
+
+`const char* pText; // local pointer`
+
+`char acBuffer[6]; // local array of chars`
 
 ## X-Plane protocols
 
