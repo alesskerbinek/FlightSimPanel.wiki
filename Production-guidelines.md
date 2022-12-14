@@ -11,8 +11,8 @@ Each unit has to have assigned an unique serial number (SN). To provide more tra
 
 IMPORTANT: Each unit produced for any other purpose than development and testing has to be entered in the table below.
 
-| SN | Type | Configuration |
-|--|--|--|
-| 1000 | NavCom | Com |
-| 1001 | NavCom | Xpndr |
+| SN | Type | Configuration | Production date |
+|--|--|--|--|
+| 1000 | NavCom | Com | 2022-12-06 |
+| 1001 | NavCom | Xpndr | 2022-12-06 |
 
