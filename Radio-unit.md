@@ -22,6 +22,8 @@ Right rotary changes standby frequency, clicking changes between MHz and kHz sec
 
 Left rotary changes volume setting and momentarily shows volume value instead of stand by frequency. After timeout (2s), stand by frequency is shown again. If rotating right rotary while volume value is displayed, it shows stand by frequency instead.
 
+Right rotary long press turns unit on/off.
+
 Hardware supports adding potentiometer instead of left rotary encoder (for volume). Check PCB schematics for which components must be removed as well. Then potentiometer is used as voltage divider and it's value can be read with  ESP32 native ADC. In such case the software has to modified as well of course.
 
 ### Used DataRefs and Commands
