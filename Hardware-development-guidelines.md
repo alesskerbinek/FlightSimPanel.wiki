@@ -86,6 +86,9 @@ ROTARY 4 POSITION (FUEL)
 LIMIT SWITCH (FUEL)
 * https://www.aliexpress.com/item/32273125391
 
+SPRING BALL PLUNGER (FUEL)
+* https://www.aliexpress.com/item/32959001335
+
 SLIDE SWITCH FOR KLIXON REPLICA
 * https://www.aliexpress.com/item/32721440534.html
 * https://www.aliexpress.com/item/4000030382277.html
