@@ -14,7 +14,7 @@ Left two 3 Digit 7-segment display are used for showing active frequency and rig
 
 Right rotary changes stand by frequency, clicking changes between MHz and kHz sections. 
 
-Left rotary changes OBS setting and momentarily shows OBS value instead of standy frequency. Clicking left rotary toggles between OBS and standy frequency display. After timeout (5s) standby frequency is shown (or maybe not???). If rotating right rotary while OBS value displayed, show standby frequency instead.
+Left rotary changes OBS setting and momentarily shows OBS value instead of standy frequency. Clicking left rotary toggles between OBS and stand by frequency display. After timeout (2s) standby frequency is shown again (or maybe not??). If rotating right rotary while OBS value displayed, show standby frequency instead.
 
 Or maybe the left rotary press toggles between OBS and heading bug setting mode? After 2s of inactivity, the unit goes back to OBS mode. The issue here is that we don't have an indication of current mode. Maybe the idea of showing OBS/BUG value on display is not that bad after all.
 
