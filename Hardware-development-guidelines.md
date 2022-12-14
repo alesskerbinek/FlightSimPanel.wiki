@@ -83,6 +83,9 @@ Push Pull Switch (CARB HEAT)
 ROTARY 4 POSITION (FUEL)
 * https://www.aliexpress.com/item/1005003375061990.html (4.50€)
 
+LIMIT SWITCH (FUEL)
+* https://www.aliexpress.com/item/32273125391
+
 SLIDE SWITCH FOR KLIXON REPLICA
 * https://www.aliexpress.com/item/32721440534.html
 * https://www.aliexpress.com/item/4000030382277.html
