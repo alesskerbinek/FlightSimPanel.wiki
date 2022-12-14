@@ -16,11 +16,13 @@ Requirements:
 
 `* optional`
 
-Left two 3 Digit 7-segment display are used for showing active frequency and right two for standby frequency. The frequency is shown in MMM.KKK format (three digits for MHz part and three digits for kHz part) to support 8.33 kHz channels.
+Left two 3 Digit 7-segment display are used for showing active frequency and right two for standby frequency. The frequency is shown in MMM.KKK format (three digits for MHz section and three digits for kHz section) to support 8.33 kHz channels.
 
+Right rotary changes standby frequency, clicking changes between MHz and kHz sections.
 
+Left rotary changes volume setting and momentarily shows volume value instead of stand by frequency. After timeout (2s), stand by frequency is shown again. If rotating right rotary while volume value is displayed, it shows stand by frequency instead.
 
-Instead of rotary encoder we can add additional potentiometer for Volume. Check if Simulator support volume command, otherwise just change value on the standby frequency display. The left rotary press can have ON/OFF function.
+Hardware supports adding potentiometer instead of left rotary encoder (for volume). Check PCB schematics for which components must be removed as well. Then potentiometer is used as voltage divider and it's value can be read with  ESP32 native ADC. In such case the software has to modified as well of course.
 
 ### Used DataRefs and Commands
 
