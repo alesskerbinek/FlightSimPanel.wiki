@@ -13,6 +13,7 @@ See [Hardware development guidelines](Hardware-development-guidelines) for detai
 Hardware development consists of:
 * selecting technologies
 * defining configuration protocol
-* coding
+* coding user interface
+* coding simulator communication
 
 See [Software development guidelines](Software-development-guidelines) on separate page.
