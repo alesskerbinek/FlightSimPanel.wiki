@@ -14,7 +14,20 @@ Requirements:
 | 1x | output | 4 Digit 7-segment display | Active Squawk |
 | 1x | output | 3 Digit 7-segment display | Current mode |
 
-Instead of a rotary encoder we could add 10 numeric buttons, but that would require additional PCB.
+
+Left (3 Digit) 7-segment display shows current mode. Right (4 Digit) 7-segment display shows selected squawk. 
+
+Rotary knob changes squawk digit by digit. Pressing the rotary knob selects digit to edit.
+
+SBY, ON, ALT buttons select corresponding mode.
+
+OFF button only shows "OFF" characters on left display for the time the button is pressed. Is button is pressed long enough to detect long press, the unit turns off.
+
+IDT button sends ident command to simulator. Characters "IDT" blink on left display for the time ident is being active.
+
+VFR button sets squawk 2000. This can be configurable via [configuration protocol](Configuration-Protocol) in later versions.
+
+IDEA: Instead of a rotary encoder we could add 10 numeric buttons, but that would require additional PCB.
 
 Datarefs:
 * sim/cockpit2/radios/actuators/transponder_code	int	y	transponder_code	Current Transponder code (0000-7777)
