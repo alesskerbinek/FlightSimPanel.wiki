@@ -12,7 +12,7 @@ Requirements:
 
 Left two 3 Digit 7-segment display are used for showing active frequency and right two for standby frequency. The frequency is shown in MMM.KK format (three digits for MHz part and two digits for kHz part). This makes two unused digits.
 
-Right rotary changes standy by frequency, clicking changes between MHz and kHz sections. 
+Right rotary changes stand by frequency, clicking changes between MHz and kHz sections. 
 
 Left rotary changes OBS setting and momentarily shows OBS value instead of standy frequency. Clicking left rotary toggles between OBS and standy frequency display. After timeout (5s) standby frequency is shown (or maybe not???). If rotating right rotary while OBS value displayed, show standby frequency instead.
 
