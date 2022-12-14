@@ -11,6 +11,7 @@ Requirements:
 | --- | --- | --- | --- |
 | 1x | input | Rotary Encoder with push button | Frequency select |
 | 3x | input | Pushbutton | Switch, FLT/TMR, SET/RST |
+| 2x | input | Pushswitch | ADF, BFO |
 | 2x | output | 4 Digit 7-segment display | Active and Standby frequency |
 
 Commands:
