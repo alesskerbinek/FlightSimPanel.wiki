@@ -13,9 +13,11 @@ SN 999 and lower are reserved for prototypes and are not being registered or tra
 | Device | SN range |
 |--|--|
 | All prototypes | 1-999 |
-| NavCom | 1000-1999 |
+| NavCom* | 1000-1999 |
 | Autopilot | 2000-2999 |
 | AudioPanel | 3000-3999 |
+
+\* NavCom units (Com, Nav, Adf, Xpndr) all share the same range.
 
 IMPORTANT: Each unit produced for any other purpose than development and testing has to be entered in the table below.
 
