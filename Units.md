@@ -35,8 +35,7 @@ Radio/VOR/ADF/XPNDR use same PCB with following inputs/outputs:
 * Each unit has separate header for power supply and two additional pins that can be used as GPIO, UART or I2C bus.
 * Microcontrollers used on units are ESP32 (WROOM 32D) with build in antenna.
 * Besides programming and I2C/UART port ESP32 has 21 GPIO pins that can be used for reading buttons, switches or driving LEDs, indicators.
-* Radio, VOR, ADF and XPNDR use the same PCB.
-* Production time configuration (Serial number, device type...) is configured using configuration protocol via programming/debug port.
+* Production time configuration (Serial number, device type...) is configured using [configuration protocol](Configuration-Protocol) via programming/debug port.
 * User configuration (WiFi access point parameters...) is configured using configuration protocol via programming/debug port.
-* User freindlier PC software for user configuration might be developed.
+* User friendlier PC software for user configuration might be developed.
 * User configuration might be as well implemented by unit creating it's own access point and HTTP server serving configuration website.
