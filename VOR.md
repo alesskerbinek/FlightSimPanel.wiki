@@ -10,7 +10,7 @@ Requirements:
 | 1x | input | Pushbutton | Switch |
 | 4x | output | 3 Digit 7-segment display | Active and Standby frequency |
 
-Left two 3 Digit 7-segment display are used for showing active frequency and right two for standby frequency. The frequency is shown in MMM.KK format (three digits for MHz part and two digits for kHz part). This makes two unused digits.
+Left two 3 Digit 7-segment display are used for showing active frequency and right two for standby frequency. The frequency is shown in MMM.KK format (three digits for MHz section and two digits for kHz section). This makes two unused digits.
 
 Right rotary changes stand by frequency, clicking changes between MHz and kHz sections. 
 
