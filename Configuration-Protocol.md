@@ -95,7 +95,11 @@ This sentence is used for setting Network/WiFi connection parameters.
 
 Format:
 
-`$PWIFI,SET,ZANDAnet,Kra*******va7,2000,192.168.8.129,49000*3c<CR><LF>`
+`$PWIFI,SET,<SSID>,<password>,<local_port>,<remote_ip>,<remote_port>*<CSUM><CR><LF>`
+
+Example:
+
+`$PWIFI,SET,HomeNet,pass1234,2000,192.168.8.129,49000*70<CR><LF>`
 
 ## Debug and Error sentences
 These sentences are being output from unit for testing and development purposes. These sentences does not contain checksum.
