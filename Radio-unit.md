@@ -16,6 +16,10 @@ Requirements:
 
 `* optional`
 
+Left two 3 Digit 7-segment display are used for showing active frequency and right two for standby frequency. The frequency is shown in MMM.KKK format (three digits for MHz part and three digits for kHz part) to support 8.33 kHz channels.
+
+
+
 Instead of rotary encoder we can add additional potentiometer for Volume. Check if Simulator support volume command, otherwise just change value on the standby frequency display. The left rotary press can have ON/OFF function.
 
 ### Used DataRefs and Commands
