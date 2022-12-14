@@ -8,9 +8,15 @@ Requirements:
 
 | No | Type | Item | Function |
 | --- | --- | --- | --- |
-| 11 | input | Buttons | MKR MUTE, TX 1/2, RX 1/2, NAV1, NAV2, DME, ADF1, ADF2, MKR |
-| 10+3 | output | LEDs | Marker |
+| 11 | input | Buttons | MKR MUTE, MKR SENS, TX1, TX2, RX1, RX2, NAV1, NAV2, DME, ADF1, ADF2, MKR |
+| 16 | output | LEDs | Each RX and TX (10) + Marker sens (2) + Marker mute (1) + Marker signal (3) |
 | 1 | input | Potentiometer | Volume |
+
+
+| | | | |  | | |  | | | |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| O | M | I | | . MUTE | | COM1 | COM2 |  | NAV1 | NAV2 | DME | |
+|   | O |   | | : SENS | | TX 1 | TX 2 |  | ADF1 | ADF2 | MKR | | 
 
 We can add additional potentiometer for Volume to achive symetric look. But it has to have some function.
 
