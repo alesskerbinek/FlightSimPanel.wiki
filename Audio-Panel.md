@@ -8,7 +8,7 @@ Requirements:
 
 | No | Type | Item | Function |
 | --- | --- | --- | --- |
-| 11 | input | Buttons | MKR MUTE, MKR SENS, TX1, TX2, RX1, RX2, NAV1, NAV2, DME, ADF1, ADF2, MKR |
+| 12 | input | Buttons | MKR MUTE, MKR SENS, TX1, TX2, RX1, RX2, NAV1, NAV2, DME, ADF1, ADF2, MKR |
 | 16 | output | LEDs | Each RX and TX (10) + Marker sens (2) + Marker mute (1) + Marker signal (3) |
 | 1 | input | Potentiometer | Volume |
 
@@ -19,6 +19,8 @@ Requirements:
 |   | O |   | | : SENS | | TX 1 | TX 2 |  | ADF1 | ADF2 | MKR | | 
 
 We can add additional potentiometer for Volume to achive symetric look. But it has to have some function.
+
+You can solve 12 buttons with two 8->3 encoders (6 data lines). And 16 LEDs with two 3->8 decoders (3+2 data lines). For potentiometer you need one input only.
 
 X-Plane supports 8 audio channels that can be monitored or muted: COM1/2, NAV 1/2, ADF 1/2, DME, and markers.
 
