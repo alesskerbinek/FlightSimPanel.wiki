@@ -1,6 +1,14 @@
 # Serial numbers allocation
 
-Each unit has to have assigned an unique serial number (SN). To provide more transparent administration the serial numbers are divided into different ranges depending on the type of device. Valid SN values are between 1 and 2^32-1. 0 is NOT a valid SN. SN 999 and lower are reserved for prototypes and are not being registered or tracked anywhere.
+Each unit has to have assigned an unique serial number (SN). 
+
+To provide more transparent administration the serial numbers are divided into different ranges depending on the type of device. 
+
+Valid SN values are between 1 and 2^32-1. 
+
+0 is NOT a valid SN. 
+
+SN 999 and lower are reserved for prototypes and are not being registered or tracked anywhere.
 
 | Device | SN range |
 |--|--|
