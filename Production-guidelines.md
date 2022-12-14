@@ -19,7 +19,7 @@ SN 999 and lower are reserved for prototypes and are not being registered or tra
 
 IMPORTANT: Each unit produced for any other purpose than development and testing has to be entered in the table below.
 
-| SN | Type | Configuration | Production date |
+| SN | Type | Subtype | Production date |
 |--|--|--|--|
 | 1000 | NavCom | Com | 2022-12-06 |
 | 1001 | NavCom | Xpndr | 2022-12-06 |
