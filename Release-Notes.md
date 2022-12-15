@@ -1,6 +1,6 @@
 # NavCom
 
-Following is the list of firmware releases for project NavCom ([Radio](Radio unit), [VOR](VOR), [ADF](ADF), [Xpndr](Xpndr)) and it's features.
+Following is the list of firmware releases for project NavCom ([Radio](Radio-unit), [VOR](VOR), [ADF](ADF), [Xpndr](Xpndr)) and it's features.
 
 ## 1.0.0 (release date: 20xx-xx-xx) - initial version
 
