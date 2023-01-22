@@ -8,4 +8,4 @@ Please check the [production guidelines](Production-guidelines) as well. For fea
 
 Each unit is configurable via [NMEA  0183 like protocol](Configuration-Protocol). It is a plan to develop a configuration application for PC.
 
-For X-Plane configuration please refer to the [dedicated page](X-Plane-confguration). 
+For X-Plane configuration please refer to the [dedicated page](X-Plane-configuration). 
