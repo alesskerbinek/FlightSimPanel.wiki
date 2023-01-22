@@ -1,3 +1,10 @@
+# Production instructions
+
+Instructions for producing the individual [unit](Units) can be found on the separate pages:
+* [Radio, VOR, ADF and XPNDR - production](NavCom_-_production)
+* [AudioPanel - production](AudioPanel_-_production)
+* [Autopilot - production](Autopilot_-_production)
+
 # Serial numbers allocation
 
 Each unit has to have assigned an unique serial number (SN). 
