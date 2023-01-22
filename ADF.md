@@ -1,3 +1,5 @@
+### General
+
 The purpose of this unit is to simulate the ADF receivers like:
 * [KR 87](https://www.bendixking.com/en/products/nc/navigation-and-communication/kr-87) by Bendix King
 
@@ -5,7 +7,7 @@ The purpose of this unit is to simulate the ADF receivers like:
 
 KR 87 Manual: http://www.aeroclub-nuernberg.de/pdf-neu/ADF_KR_87.pdf
 
-Requirements:
+### Features
 
 | No | Type | Item | Function |
 | --- | --- | --- | --- |
@@ -15,6 +17,8 @@ Requirements:
 | 2x | output | 4 Digit 7-segment display | Active and Standby frequency |
 
 \* optional
+
+### Functional description
 
 Left 4 Digit 7-segment display shows active frequency. Right 4 Digit 7-segment display shows value depending on the display mode. The unit can be in three display modes (Frequency, Flight time, Elapsed time). In Frequency mode, the display shows standby frequency and in Flight or Elapsed time mode the corresponding timer value.
 
@@ -30,7 +34,7 @@ RST button resets elapsed timer value to 0 not observing the current display mod
 
 Right rotary long press turns unit on/off.
 
-Commands:
+### Used DataRefs and Commands:
 
 * sim/radios/power_adf1_dn                           Power ADF1 dn.
 * sim/radios/power_adf1_up                           Power ADF1 up.
