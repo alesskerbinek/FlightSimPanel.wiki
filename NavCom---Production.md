@@ -8,7 +8,7 @@ They all share the same PCB.
 
 ## Sources
 
-PCB gerber files and casing stereolitography files can be found in Code section (https://github.com/alesskerbinek/FlightSimPanel/tree/main/Hardware/NavCom)/).
+PCB gerber files and casing stereolitography files can be found in Code section (https://github.com/alesskerbinek/FlightSimPanel/tree/main/Hardware/NavCom).
 
 ## Radio unit specifics 
 
