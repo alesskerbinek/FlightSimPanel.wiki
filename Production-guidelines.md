@@ -1,9 +1,9 @@
 # Production instructions
 
 Instructions for producing the individual [unit](Units) can be found on the separate pages:
-* [Radio, VOR, ADF and XPNDR - production](NavCom_-_production)
-* [AudioPanel - production](AudioPanel_-_production)
-* [Autopilot - production](Autopilot_-_production)
+* [Radio, VOR, ADF and XPNDR - production](NavCom_production)
+* [AudioPanel - production](AudioPanel_production)
+* [Autopilot - production](Autopilot_production)
 
 # Serial numbers allocation
 
