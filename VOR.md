@@ -1,14 +1,18 @@
+### General
+
 The purpose of this unit is to simulate the VOR/LOC receivers like:
 * [KN 53](https://www.bendixking.com/en/products/nc/navigation-and-communication/kn-53) by Bendix King
 * [GNC 255](https://www.garmin.com/en-US/p/102764) by Garmin
 
-Requirements:
+### Features
 
 | No | Type | Item | Function |
 | --- | --- | --- | --- |
 | 2x | input | Rotary Encoders with push button | Frequency and OBS |
 | 1x | input | Pushbutton | Switch |
 | 4x | output | 3 Digit 7-segment display | Active and Standby frequency |
+
+### Functional description
 
 Left two 3 Digit 7-segment display are used for showing active frequency and right two for standby frequency. The frequency is shown in MMM.KK format (three digits for MHz section and two digits for kHz section). This makes two unused digits.
 
@@ -20,7 +24,7 @@ Or maybe the left rotary press toggles between OBS and heading bug setting mode?
 
 Right rotary long press turns unit on/off.
 
-Commands:
+### Used DataRefs and Commands
 
 * sim/radios/power_nav1_off                          Power NAV1 off.
 * sim/radios/power_nav1_on                           Power NAV1 on
