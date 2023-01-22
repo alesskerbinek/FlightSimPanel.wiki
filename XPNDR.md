@@ -32,7 +32,7 @@ VFR button sets squawk 2000. This can be configurable via [configuration protoco
 
 IDEA: Instead of a rotary encoder we could add 10 numeric buttons, but that would require additional PCB.
 
-### USed DataRefs and Commands
+### Used DataRefs and Commands
 
 Datarefs:
 * sim/cockpit2/radios/actuators/transponder_code	int	y	transponder_code	Current Transponder code (0000-7777)
