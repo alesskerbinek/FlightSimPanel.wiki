@@ -43,4 +43,4 @@ Right rotary long press turns unit on/off.
 | Com 2 | Command | Write | sim/radios/obs2_down | Decrease OBS for 1 degree |
 | Com 2 | Command | Write | sim/radios/nav2_standy_flip | Flip active and standby frequency |
 | Com 1 & 2 | Data | Read | 97 | NAV 1 & NAV 2 frequency |
-| Com 1 & 2| Data | Read | 98 | NAV 1 & NAV 2 omni-bearing selector (OBS) |
+| Com 1 & 2| Data | Read | 98 | NAV 1 & NAV 2 omni-bearing selector |
