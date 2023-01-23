@@ -12,16 +12,16 @@ Radio/VOR/ADF/XPNDR use same PCB with following inputs/outputs:
 * 2 headers with power supply (5VDC and GND) and two additional data pins (F1 and F2) for daisy chaining.
 
 ## Ideas for the future:
-* [Audio Panel](Audio-Panel/)
-* [Autopilot](Autopilot/)
-* [DME](DME/)
-* [Master Switches](Master-Switches/)
-* [Light Switches](Light-Switches/)
-* [Gear & Flaps](Gear-Flaps/)
-* [Fuel selector](Fuel-selector/)
-* [Lever](Lever/) (throttle quadrant)
-* [Annunciator Panel](Annunciator-Panel/)
-* [Klixon Circuit Breakers replica](Circuit-Breakers/)
+* [Audio Panel](Audio-Panel)
+* [Autopilot](Autopilot)
+* [DME](DME)
+* [Master Switches](Master-Switches)
+* [Light Switches](Light-Switches)
+* [Gear & Flaps](Gear-Flaps)
+* [Fuel selector](Fuel-selector)
+* [Lever](Lever) (throttle quadrant)
+* [Annunciator Panel](Annunciator-Panel)
+* [Klixon Circuit Breakers replica](Circuit-Breakers)
 
 ## General guidelines for designing new units
 * Each unit has to serve it's purpose. It's not a goal to produce the identical look and feel as certified instruments. Each button, LED, display, etc. has to have function.
