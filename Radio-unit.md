@@ -36,9 +36,17 @@ Hardware supports adding potentiometer instead of left rotary encoder (for volum
 | --- | --- | --- | --- | --- |
 | Com 1 | DataRef | Read & Write | sim/cockpit2/radios/actuators/com1_frequency_hz_833 | Read active frequency and set Emergency frequency |
 | Com 1 | DataRef | Read | sim/cockpit2/radios/actuators/com1_standby_frequency_hz_833 | Read standby frequency |
+| Com 1 | Command | Write | sim/radios/stby_com1_coarse_up | Increase standby frequency MHz |
+| Com 1 | Command | Write | sim/radios/stby_com1_coarse_down | Decrease standby frequency MHz |
+| Com 1 | Command | Write | sim/radios/stby_com1_fine_up_833 | Increase standby frequency kHz |
+| Com 1 | Command | Write | sim/radios/stby_com1_fine_down_833 | Decrease standby frequency kHz |
 | Com 1 | Command | Write | sim/radios/com1_standy_flip | Flip active and standby frequency |
 | Com 2 | DataRef | Read & Write | sim/cockpit2/radios/actuators/com2_frequency_hz_833 | Read active frequency and set Emergency frequency |
 | Com 2 | DataRef | Read | sim/cockpit2/radios/actuators/com2_standby_frequency_hz_833 | Read standby frequency |
+| Com 2 | Command | Write | sim/radios/stby_com2_coarse_up | Increase standby frequency MHz |
+| Com 2 | Command | Write | sim/radios/stby_com2_coarse_down | Decrease standby frequency MHz |
+| Com 2 | Command | Write | sim/radios/stby_com2_fine_up_833 | Increase standby frequency kHz |
+| Com 2 | Command | Write | sim/radios/stby_com2_fine_down_833 | Decrease standby frequency kHz |
 | Com 2 | Command | Write | sim/radios/com2_standy_flip | Flip active and standby frequency |
 
 
