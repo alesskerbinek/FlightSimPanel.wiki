@@ -28,20 +28,20 @@ Right rotary long press turns unit on/off.
 
 | Unit | Type | Direction | String | Function |
 | --- | --- | --- | --- | --- |
-| Nav 1 | Command | Write | sim/radios/stby_nav1_coarse_up | Increase standby frequency MHz |
-| Nav 1 | Command | Write | sim/radios/stby_nav1_coarse_down | Decrease standby frequency MHz |
-| Nav 1 | Command | Write | sim/radios/stby_nav1_fine_up | Increase standby frequency kHz |
-| Nav 1 | Command | Write | sim/radios/stby_nav1_fine_down | Decrease standby frequency kHz |
-| Nav 1 | Command | Write | sim/radios/obs1_up | Increase OBS for 1 degree |
-| Nav 1 | Command | Write | sim/radios/obs1_down | Decrease OBS for 1 degree |
-| Nav 1 | Command | Write | sim/radios/nav1_standy_flip | Flip active and standby frequency |
-| Nav 2 | Command | Write | sim/radios/stby_nav2_coarse_up | Increase standby frequency MHz |
-| Nav 2 | Command | Write | sim/radios/stby_nav2_coarse_down | Decrease standby frequency MHz |
-| Nav 2 | Command | Write | sim/radios/stby_nav2_fine_up | Increase standby frequency kHz |
-| Nav 2 | Command | Write | sim/radios/stby_nav2_fine_down | Decrease standby frequency kHz |
-| Nav 2 | Command | Write | sim/radios/obs2_up | Increase OBS for 1 degree |
-| Nav 2 | Command | Write | sim/radios/obs2_down | Decrease OBS for 1 degree |
-| Nav 2 | Command | Write | sim/radios/nav2_standy_flip | Flip active and standby frequency |
-| Nav 1 & 2 | Data | Read | 97 | NAV 1 & NAV 2 frequency |
-| Nav 1 & 2| Data | Read | 98 | NAV 1 & NAV 2 omni-bearing selector |
-| nav 1 & 2 | DataRef | Read | sim/cockpit/autopilot/heading | Change HSI heading bug |
+| VOR 1 | Command | Write | sim/radios/stby_nav1_coarse_up | Increase standby frequency MHz |
+| VOR 1 | Command | Write | sim/radios/stby_nav1_coarse_down | Decrease standby frequency MHz |
+| VOR 1 | Command | Write | sim/radios/stby_nav1_fine_up | Increase standby frequency kHz |
+| VOR 1 | Command | Write | sim/radios/stby_nav1_fine_down | Decrease standby frequency kHz |
+| VOR 1 | Command | Write | sim/radios/obs1_up | Increase OBS for 1 degree |
+| VOR 1 | Command | Write | sim/radios/obs1_down | Decrease OBS for 1 degree |
+| VOR 1 | Command | Write | sim/radios/nav1_standy_flip | Flip active and standby frequency |
+| VOR 2 | Command | Write | sim/radios/stby_nav2_coarse_up | Increase standby frequency MHz |
+| VOR 2 | Command | Write | sim/radios/stby_nav2_coarse_down | Decrease standby frequency MHz |
+| VOR 2 | Command | Write | sim/radios/stby_nav2_fine_up | Increase standby frequency kHz |
+| VOR 2 | Command | Write | sim/radios/stby_nav2_fine_down | Decrease standby frequency kHz |
+| VOR 2 | Command | Write | sim/radios/obs2_up | Increase OBS for 1 degree |
+| VOR 2 | Command | Write | sim/radios/obs2_down | Decrease OBS for 1 degree |
+| VOR 2 | Command | Write | sim/radios/nav2_standy_flip | Flip active and standby frequency |
+| VOR 1 & 2 | Data | Read | 97 | NAV 1 & NAV 2 frequency |
+| VOR 1 & 2| Data | Read | 98 | NAV 1 & NAV 2 omni-bearing selector |
+| VOR 1 & 2 | DataRef | Read | sim/cockpit/autopilot/heading | Change HSI heading bug |
