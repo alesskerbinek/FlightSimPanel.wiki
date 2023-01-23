@@ -47,16 +47,18 @@ Right rotary long press turns unit on/off.
 | Adf 1 | Command | Write | sim/radios/stby_adf1_ones_up | Increase standby frequency for 1 kHz |
 | Adf 1 | Command | Write | sim/radios/stby_adf1_ones_up | Decrease standby frequency for 1 kHz |
 | Adf 1 | Command | Write | sim/radios/adf1_standy_flip | Flip active and standby frequency |
-| Adf 1 | Command | Write | sim/radios/adf2_power_mode_1 | Switches to ANT mode |
-| Adf 1 | Command | Write | sim/radios/adf2_power_mode_2 | Switches to ADF mode|
-| Adf 1 | Command | Write | sim/radios/adf2_power_mode_3 | Turns BFO mode |
-VOR ima tudi DataRef !!!!!!!!!!!!!!!!
-TODO Adf2
-
-| Com 2 | DataRef | Read & Write | sim/cockpit2/radios/actuators/com2_frequency_hz_833 | Read active frequency and set Emergency frequency |
-| Com 2 | DataRef | Read | sim/cockpit2/radios/actuators/com2_standby_frequency_hz_833 | Read standby frequency |
-| Com 2 | Command | Write | sim/radios/stby_com2_coarse_up | Increase standby frequency MHz |
-| Com 2 | Command | Write | sim/radios/stby_com2_coarse_down | Decrease standby frequency MHz |
-| Com 2 | Command | Write | sim/radios/stby_com2_fine_up_833 | Increase standby frequency kHz |
-| Com 2 | Command | Write | sim/radios/stby_com2_fine_down_833 | Decrease standby frequency kHz |
-| Com 2 | Command | Write | sim/radios/com2_standy_flip | Flip active and standby frequency |
+| Adf 1 | Command | Write | sim/radios/adf1_power_mode_1 | Switches to ANT mode |
+| Adf 1 | Command | Write | sim/radios/adf1_power_mode_2 | Switches to ADF mode|
+| Adf 1 | Command | Write | sim/radios/adf1_power_mode_3 | Turns BFO mode |
+| Adf 2 | DataRef | Read | sim/cockpit/radios/adf2_freq_hz | Read active frequency |
+| Adf 2 | DataRef | Read | sim/cockpit/radios/adf2_stdby_freq_hz | Read standby frequency |
+| Adf 2 | Command | Write | sim/radios/stby_adf2_hundreds_thous_up | Increase standby frequency for 100 kHz |
+| Adf 2 | Command | Write | sim/radios/stby_adf2_hundreds_thous_down | Decrease standby frequency for 100 kHz |
+| Adf 2 | Command | Write | sim/radios/stby_adf2_tens_up | Increase standby frequency for 10 kHz |
+| Adf 2 | Command | Write | sim/radios/stby_adf2_tens_down | Decrease standby frequency for 10 kHz |
+| Adf 2 | Command | Write | sim/radios/stby_adf2_ones_up | Increase standby frequency for 1 kHz |
+| Adf 2 | Command | Write | sim/radios/stby_adf2_ones_up | Decrease standby frequency for 1 kHz |
+| Adf 2 | Command | Write | sim/radios/adf2_standy_flip | Flip active and standby frequency |
+| Adf 2 | Command | Write | sim/radios/adf2_power_mode_1 | Switches to ANT mode |
+| Adf 2 | Command | Write | sim/radios/adf2_power_mode_2 | Switches to ADF mode|
+| Adf 2 | Command | Write | sim/radios/adf2_power_mode_3 | Turns BFO mode |
