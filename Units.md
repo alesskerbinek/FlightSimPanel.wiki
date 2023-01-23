@@ -1,8 +1,8 @@
 ## Units currently in development:
-* [Radio](Radio-unit/)
-* [VOR](VOR/)
-* [ADF](ADF/)
-* [XPNDR](XPNDR/)
+* [Radio](Radio-unit)
+* [VOR](VOR)
+* [ADF](ADF)
+* [XPNDR](XPNDR)
 
 Radio/VOR/ADF/XPNDR use same PCB with following inputs/outputs:
 * 14 digit 7-segment-display (using 8 outputs for data bus and 4 for digit select), 
