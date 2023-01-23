@@ -26,20 +26,21 @@ Right rotary long press turns unit on/off.
 
 ### Used DataRefs and Commands
 
-* sim/radios/power_nav1_off                          Power NAV1 off.
-* sim/radios/power_nav1_on                           Power NAV1 on
-* sim/radios/stby_nav1_coarse_down                   NAV 1 standby coarse down.
-* sim/radios/stby_nav1_coarse_up                     NAV 1 standby coarse up.
-* sim/radios/stby_nav1_fine_down                     NAV 1 standby fine down.
-* sim/radios/stby_nav1_fine_up                       NAV 1 standby fine up.
-* sim/radios/nav1_standy_flip                        NAV 1 flip standby.
-
-* same for nav2
-
-* sim/radios/obs1_down                               OBS 1 down.
-* sim/radios/obs1_up                                 OBS 1 up.
-
-* same for obs2 
-
-* sim/radios/obs_HSI_down                            OBS HSI down.
-* sim/radios/obs_HSI_up                              OBS HSI up.
+| Unit | Type | Direction | String | Function |
+| --- | --- | --- | --- | --- |
+| Com 1 | Command | Write | sim/radios/stby_nav1_coarse_up | Increase standby frequency MHz |
+| Com 1 | Command | Write | sim/radios/stby_nav1_coarse_down | Decrease standby frequency MHz |
+| Com 1 | Command | Write | sim/radios/stby_nav1_fine_up | Increase standby frequency kHz |
+| Com 1 | Command | Write | sim/radios/stby_nav1_fine_down | Decrease standby frequency kHz |
+| Com 1 | Command | Write | sim/radios/obs1_up | Increase OBS for 1 degree |
+| Com 1 | Command | Write | sim/radios/obs1_down | Decrease OBS for 1 degree |
+| Com 1 | Command | Write | sim/radios/nav1_standy_flip | Flip active and standby frequency |
+| Com 2 | Command | Write | sim/radios/stby_nav2_coarse_up | Increase standby frequency MHz |
+| Com 2 | Command | Write | sim/radios/stby_nav2_coarse_down | Decrease standby frequency MHz |
+| Com 2 | Command | Write | sim/radios/stby_nav2_fine_up | Increase standby frequency kHz |
+| Com 2 | Command | Write | sim/radios/stby_nav2_fine_down | Decrease standby frequency kHz |
+| Com 2 | Command | Write | sim/radios/obs2_up | Increase OBS for 1 degree |
+| Com 2 | Command | Write | sim/radios/obs2_down | Decrease OBS for 1 degree |
+| Com 2 | Command | Write | sim/radios/nav2_standy_flip | Flip active and standby frequency |
+| Com 1 & 2 | Data | Read | 97 | NAV 1 & NAV 2 frequency |
+| Com 1 & 2| Data | Read | 98 | NAV 1 & NAV 2 omni-bearing selector (OBS) |
