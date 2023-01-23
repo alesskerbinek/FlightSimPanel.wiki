@@ -34,25 +34,20 @@ IDEA: Instead of a rotary encoder we could add 10 numeric buttons, but that woul
 
 ### Used DataRefs and Commands
 
-Datarefs:
-* sim/cockpit2/radios/actuators/transponder_code	int	y	transponder_code	Current Transponder code (0000-7777)
-* sim/cockpit2/radios/actuators/transponder_mode	int	y	enum	Transponder mode (off=0,stdby=1,on=2,test=3)
-* sim/cockpit2/radios/indicators/transponder_id	int	n	bool	Whether we are squawking ident right now.
-
-Commands:
-
-* sim/transponder/transponder_off                    Transponder off.
-* sim/transponder/transponder_standby                Transponder standby.
-* sim/transponder/transponder_on                     Transponder on.
-* sim/transponder/transponder_alt                    Transponder alt.
-
-* sim/transponder/transponder_ident                  Transponder ID.
-
-* sim/transponder/transponder_thousands_down         Transponder thousands down.
-* sim/transponder/transponder_thousands_up           Transponder thousands up.
-* sim/transponder/transponder_hundreds_down          Transponder hundreds down.
-* sim/transponder/transponder_hundreds_up            Transponder hundreds up.
-* sim/transponder/transponder_tens_down              Transponder tens down.
-* sim/transponder/transponder_tens_up                Transponder tens up.
-* sim/transponder/transponder_ones_down              Transponder ones down.
-* sim/transponder/transponder_ones_up                Transponder ones up.
+| Unit | Type | Direction | String | Function |
+| --- | --- | --- | --- | --- |
+| XPNDR | Command | Write | sim/transponder/transponder_thousands_up | Increase first digit |
+| XPNDR | Command | Write | sim/transponder/transponder_thousands_down | Decrease first digit |
+| XPNDR | Command | Write | sim/transponder/transponder_hundreds_up | Increase second digit |
+| XPNDR | Command | Write | sim/transponder/transponder_hundreds_down | Decrease second digit |
+| XPNDR | Command | Write | sim/transponder/transponder_tens_up | Increase third digit |
+| XPNDR | Command | Write | sim/transponder/transponder_tens_down | Decrease third digit |
+| XPNDR | Command | Write | sim/transponder/transponder_ones_up | Increase fourth digit |
+| XPNDR | Command | Write | sim/transponder/transponder_ones_down | Decrease fourth digit |
+| XPNDR | Command | Write | sim/transponder/transponder_ident | Ident |
+| XPNDR | Command | Write | sim/transponder/transponder_off | Turn off |
+| XPNDR | Command | Write | sim/transponder/transponder_standby | Standby mode |
+| XPNDR | Command | Write | sim/transponder/transponder_on | On - A mode |
+| XPNDR | Command | Write | sim/transponder/transponder_alt | Alt - C mode |
+| XPNDR | Data | Read | 104 | Squawk, Mode and Ident status |
+| XPNDR | DataRef | Write | sim/cockpit/radios/transponder_code | Set VFR code |
