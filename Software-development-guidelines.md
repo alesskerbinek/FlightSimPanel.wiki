@@ -106,7 +106,7 @@ Exp.: CMND0 /sim/flight_controls/landing_gear_down
 
 Check: https://www.siminnovations.com/xplane/command/index.php
 
-# Additional resources
+### Additional resources
 * https://realsimcontrol.com/archive/code_archive.html
 * https://questions.x-plane.com/20760/where-can-i-get-x-plane-11-complete-udp-protocol
 * https://github.com/nasa/XPlaneConnect/wiki/Network-Information
