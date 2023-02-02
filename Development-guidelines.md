@@ -4,7 +4,7 @@
 * Each unit has to be able to be used with any other unit or any number of other units.
 * Each project has to be documented and divided into Hardware and Software section.
 
-# Hardware
+## Hardware
 Hardware development consists of:
 * finding components
 * designing PCB
@@ -13,7 +13,7 @@ Hardware development consists of:
 
 See [Hardware development guidelines](Hardware-development-guidelines) for details.
 
-# Software
+## Software
 Hardware development consists of:
 * selecting technologies
 * defining configuration protocol
