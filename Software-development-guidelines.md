@@ -1,3 +1,15 @@
+# General overview:
+* Software is developed in C++.
+* Arduino IDE is used for compiling/linking.
+* Majority of projects was written in QtCreator as development environment.
+
+# Common features
+* Production time configuration (Serial number, device type...) is configured using [configuration protocol](Configuration-Protocol) via programming/debug port.
+* User configuration (WiFi access point parameters...) is configured using configuration protocol via programming/debug port.
+* User friendlier PC software for user configuration might be developed.
+* User configuration might be as well implemented by unit creating it's own access point and HTTP server serving configuration website.
+
+# Coding
 When developing the software we keep in mind following conventions and coding styles:
 
 * Code has to be divided into classes,
@@ -35,7 +47,7 @@ Examples:
 
 `char acBuffer[6]; // local array of chars`
 
-## X-Plane protocols
+# X-Plane protocols
 
 ### DATA
 
@@ -94,7 +106,7 @@ Exp.: CMND0 /sim/flight_controls/landing_gear_down
 
 Check: https://www.siminnovations.com/xplane/command/index.php
 
-### Additional resources
+# Additional resources
 * https://realsimcontrol.com/archive/code_archive.html
 * https://questions.x-plane.com/20760/where-can-i-get-x-plane-11-complete-udp-protocol
 * https://github.com/nasa/XPlaneConnect/wiki/Network-Information
