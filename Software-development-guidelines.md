@@ -4,6 +4,10 @@
 * Majority of projects was written in QtCreator as development environment.
 
 # Common features
+* All projects are using [semantic versioning](https://semver.org/).
+* All projects are developed using the same coding styles and conventions listed in section Coding below.
+* Projects share common abstract classes.
+* Projects share common principles for configuration and network interfacing.
 * Production time configuration (Serial number, device type...) is configured using [configuration protocol](Configuration-Protocol) via programming/debug port.
 * User configuration (WiFi access point parameters...) is configured using configuration protocol via programming/debug port.
 * User friendlier PC software for user configuration might be developed.
