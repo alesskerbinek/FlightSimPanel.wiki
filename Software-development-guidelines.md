@@ -13,7 +13,7 @@
 * User friendlier PC software for user configuration might be developed.
 * User configuration might be as well implemented by unit creating it's own access point and HTTP server serving configuration website.
 
-# Coding
+## Coding
 When developing the software we keep in mind following conventions and coding styles:
 
 * Code has to be divided into classes,
@@ -51,7 +51,7 @@ Examples:
 
 `char acBuffer[6]; // local array of chars`
 
-# X-Plane protocols
+## X-Plane protocols
 
 ### DATA
 
