@@ -30,7 +30,9 @@ IMPORTANT: Each unit produced for any other purpose than development and testing
 
 | SN | Type | Subtype | Production date |
 |--|--|--|--|
-| 1000 | NavCom | Com 1 | 2022-12-06 |
+| 1000 | NavCom | Nav 1 | 2022-12-06 |
 | 1001 | NavCom | Xpndr | 2022-12-06 |
 | 1002 | NavCom | Adf 1 | 2022-12-24 |
+| 1003 | NavCom | Com 1 | 2023-02-08 |
+| 1004 | NavCom | Nav 2 | 2023-02-08 |
 
